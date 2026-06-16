@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Companies in Surat, Gujarat — Hiring Report 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  :root {
+    --bg: #0C0E12;
+    --surface: #13161C;
+    --surface2: #1A1E27;
+    --border: #252A35;
+    --accent: #5B6EF5;
+    --accent2: #A78BFA;
+    --accent3: #34D399;
+    --warn: #F59E0B;
+    --danger: #F87171;
+    --text: #E2E8F0;
+    --text-muted: #64748B;
+    --text-dim: #94A3B8;
+    --gold: #FCD34D;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #0C0E12 0%, #0F1320 50%, #0C0E12 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 60px 40px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; left: -60px;
+    width: 380px; height: 380px;
+    background: radial-gradient(circle, rgba(91,110,245,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; right: -40px;
+    width: 320px; height: 320px;
+    background: radial-gradient(circle, rgba(52,211,153,0.10) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--accent3);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(28px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.1;
+    background: linear-gradient(135deg, #fff 30%, var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 18px;
+  }
+
+  .hero-sub {
+    color: var(--text-dim);
+    font-size: 15px;
+    max-width: 560px;
+    margin-bottom: 30px;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .stat-chip {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .stat-chip .num {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .stat-chip .lbl {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* MAIN */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 48px 24px;
+  }
+
+  /* SECTION HEADERS */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+    margin-top: 52px;
+  }
+
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--accent);
+    background: rgba(91,110,245,0.12);
+    border: 1px solid rgba(91,110,245,0.25);
+    border-radius: 4px;
+    padding: 3px 8px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    text-transform: uppercase;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  /* PRIORITY BADGE */
+  .priority-1 { --badge-color: #FCD34D; --badge-bg: rgba(252,211,77,0.12); }
+  .priority-2 { --badge-color: #34D399; --badge-bg: rgba(52,211,153,0.10); }
+  .priority-3 { --badge-color: #60A5FA; --badge-bg: rgba(96,165,250,0.10); }
+  .priority-4 { --badge-color: #A78BFA; --badge-bg: rgba(167,139,250,0.10); }
+
+  /* COMPANY CARD */
+  .company-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 20px;
+    position: relative;
+    transition: border-color 0.2s;
+  }
+
+  .company-card:hover {
+    border-color: rgba(91,110,245,0.4);
+  }
+
+  .company-card.top-pick {
+    border-color: rgba(252,211,77,0.3);
+    background: linear-gradient(135deg, var(--surface) 80%, rgba(252,211,77,0.04));
+  }
+
+  .top-pick-ribbon {
+    position: absolute;
+    top: -1px; right: 22px;
+    background: var(--gold);
+    color: #000;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 5px 10px;
+    text-transform: uppercase;
+    border-radius: 0 0 6px 6px;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+
+  .company-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .company-est {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace;
+    margin-top: 2px;
+  }
+
+  .badge-group {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .badge {
+    font-size: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: 0.05em;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .badge-hire {
+    background: rgba(52,211,153,0.12);
+    color: var(--accent3);
+    border: 1px solid rgba(52,211,153,0.25);
+  }
+
+  .badge-diploma {
+    background: rgba(167,139,250,0.12);
+    color: var(--accent2);
+    border: 1px solid rgba(167,139,250,0.25);
+  }
+
+  .badge-bvoc {
+    background: rgba(96,165,250,0.12);
+    color: #60A5FA;
+    border: 1px solid rgba(96,165,250,0.25);
+  }
+
+  .badge-warn {
+    background: rgba(245,158,11,0.12);
+    color: var(--warn);
+    border: 1px solid rgba(245,158,11,0.25);
+  }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 600px) {
+    .card-body { grid-template-columns: 1fr; }
+    .hero { padding: 40px 20px; }
+    .hero-stats { gap: 14px; }
+    .container { padding: 32px 16px; }
+  }
+
+  .info-block label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .info-block p {
+    font-size: 13.5px;
+    color: var(--text-dim);
+  }
+
+  .info-block strong {
+    color: var(--accent3);
+  }
+
+  .salary-pill {
+    display: inline-block;
+    background: rgba(52,211,153,0.10);
+    border: 1px solid rgba(52,211,153,0.2);
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--accent3);
+    font-weight: 500;
+  }
+
+  .remark-box {
+    background: rgba(91,110,245,0.07);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-top: 14px;
+  }
+
+  .remark-box .remark-label {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    margin-bottom: 5px;
+  }
+
+  .remark-box p {
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.6;
+  }
+
+  .address-row {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .address-row span { color: var(--text-dim); }
+
+  .website-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .website-link:hover { text-decoration: underline; }
+
+  /* TECH STACK TAGS */
+  .tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .tech-tag {
+    font-size: 11px;
+    font-family: 'JetBrains Mono', monospace;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    border-radius: 4px;
+    padding: 2px 8px;
+  }
+
+  /* LEGEND */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 36px;
+    padding: 16px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+
+  /* DIVIDER */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 20px 0;
+  }
+
+  /* SUMMARY TABLE */
+  .summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 14px;
+  }
+
+  .summary-table th {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface2);
+  }
+
+  .summary-table td {
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-dim);
+    vertical-align: top;
+  }
+
+  .summary-table tr:last-child td { border-bottom: none; }
+  .summary-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+  .rating-dot {
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+  }
+
+  .dot-green { background: var(--accent3); }
+  .dot-yellow { background: var(--warn); }
+  .dot-blue { background: #60A5FA; }
+
+  /* FOOTER */
+  .report-footer {
+    margin-top: 60px;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  .report-footer p { font-size: 12px; color: var(--text-muted); line-height: 1.8; }
+  .report-footer strong { color: var(--text-dim); }
+
+  /* INTRO PROSE */
+  .intro-prose {
+    font-size: 14px;
+    color: var(--text-dim);
+    line-height: 1.85;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 8px;
+  }
+
+  .intro-prose a { color: var(--accent); }
+
+  .rank-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--border);
+    position: absolute;
+    right: 28px;
+    top: 20px;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .company-card { position: relative; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="eyebrow">// Research Report · June 2026 · Surat, Gujarat</div>
+  <h1>IT Companies<br>in Surat, Gujarat</h1>
+  <p class="hero-sub">A deep-dive hiring guide for B.E. CSE, B.Voc Software Development, IT & Diploma CS students — ranked by fresher-friendliness and package.</p>
+  <div class="hero-stats">
+    <div class="stat-chip"><span class="num">15+</span><span class="lbl">Companies<br>Researched</span></div>
+    <div class="stat-chip"><span class="num">₹3–6L</span><span class="lbl">Avg Fresher<br>Package Range</span></div>
+    <div class="stat-chip"><span class="num">+40%</span><span class="lbl">Surat IT Hiring<br>Growth 2026</span></div>
+    <div class="stat-chip"><span class="num">294+</span><span class="lbl">IT Firms<br>In Surat</span></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- INTRO -->
+  <div class="intro-prose">
+    Surat is quietly becoming one of Gujarat's strongest IT hubs — Vesu and Adajan are basically the Silicon Nagar of the city. 
+    <strong style="color:var(--text)">Fresh software engineers earn ₹5–6 LPA</strong>, and the city's hiring grew <strong style="color:var(--text)">+40% year-on-year in 2026</strong>. 
+    The best part? Companies here genuinely hire Diploma holders, B.Voc grads, and B.E. freshers — not just IIT-tier talent.
+    This report prioritises companies that are <em>actively hiring freshers</em>, accept diploma and B.Voc students, and offer decent packages. 
+    Companies are sorted by <strong style="color:var(--text)">Priority Tier</strong> — higher = better for your profile.
+  </div>
+
+  <!-- LEGEND -->
+  <div class="legend">
+    <div class="legend-item"><span class="badge badge-hire">🟢 Hires Freshers</span> Actively recruits fresh graduates</div>
+    <div class="legend-item"><span class="badge badge-diploma">🟣 Diploma OK</span> Diploma in CS/IT accepted</div>
+    <div class="legend-item"><span class="badge badge-bvoc">🔵 B.Voc OK</span> B.Voc Software Dev accepted</div>
+    <div class="legend-item"><span class="badge badge-warn">🟡 Internship→Job</span> Internship-to-fulltime pipeline</div>
+  </div>
+
+  <!-- ===== TIER 1: TOP PICKS ===== -->
+  <div class="section-header">
+    <span class="section-tag">🏆 Priority Tier 1</span>
+    <span class="section-title">Top Picks — Hire Freshers Aggressively</span>
+  </div>
+
+  <!-- ENACTON -->
+  <div class="company-card top-pick">
+    <div class="top-pick-ribbon">⭐ Top Pick #1</div>
+    <div class="rank-num">01</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">EnactOn Technologies Pvt. Ltd.</div>
+        <div class="company-est">Est. 2013 · 55+ Countries Served · Vesu, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-diploma">Diploma OK</span>
+        <span class="badge badge-bvoc">B.Voc OK</span>
+        <span class="badge badge-warn">Internship→Job</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block">
+        <label>Fresher Package</label>
+        <p><span class="salary-pill">₹3–5 LPA</span></p>
+        <p style="margin-top:6px">Interns earn <strong>₹10K–₹20K/month</strong> with strong conversion rate</p>
+      </div>
+      <div class="info-block">
+        <label>Domains Hiring</label>
+        <p>React.js, Node.js, Flutter, Laravel, Python, DevOps, QA Testing, UI/UX</p>
+      </div>
+      <div class="info-block">
+        <label>Student Profiles Accepted</label>
+        <p>B.E. CSE, B.Voc Soft Dev, Diploma CS/IT, BCA, B.Sc IT</p>
+      </div>
+      <div class="info-block">
+        <label>Company Type</label>
+        <p>Product + Services · B2B & SaaS · Global clients</p>
+      </div>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">ReactJS</span><span class="tech-tag">NodeJS</span><span class="tech-tag">Flutter</span>
+      <span class="tech-tag">Laravel</span><span class="tech-tag">Python</span><span class="tech-tag">MERN</span>
+      <span class="tech-tag">TypeScript</span><span class="tech-tag">AWS</span><span class="tech-tag">Docker</span>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>Honestly one of the most fresher-inclusive companies in all of Surat — they literally wrote a blog about hiring MERN freshers from zero. They take interns seriously and convert good performers to full-time. Tech stack is super modern (MERN, Flutter, AI/ML) so you actually <em>learn</em> here, not just maintain old PHP. The global client base means your work ships to real users. Highly recommended as a first company for any CS/IT/B.Voc grad.</p>
+    </div>
+    <div class="address-row">📍 <span>605, Luxuria Business Hub, Nr. VR Mall, Surat–Dumas Rd, Vesu, Surat 395007</span></div>
+    <a href="https://www.enacton.com/careers" class="website-link">🌐 enacton.com/careers</a>
+  </div>
+
+  <!-- VISION INFOTECH -->
+  <div class="company-card top-pick">
+    <div class="top-pick-ribbon">⭐ Top Pick #2</div>
+    <div class="rank-num">02</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Vision Infotech</div>
+        <div class="company-est">Surat (HQ) + Ahmedabad, Navsari, USA branches</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-diploma">Diploma OK</span>
+        <span class="badge badge-bvoc">B.Voc OK</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block">
+        <label>Fresher Package</label>
+        <p><span class="salary-pill">₹2.5–4.5 LPA</span></p>
+      </div>
+      <div class="info-block">
+        <label>Domains Hiring</label>
+        <p>ReactJS, NodeJS, PHP, .NET, Flutter, Zoho Dev, SEO, Digital Marketing, QA</p>
+      </div>
+      <div class="info-block">
+        <label>Student Profiles Accepted</label>
+        <p>B.E. CSE, IT, CE, BCA, B.Sc CS/IT, <strong>Diploma CS/IT</strong>, B.Voc, MCA, M.Sc IT</p>
+      </div>
+      <div class="info-block">
+        <label>Current Openings (June '26)</label>
+        <p>Zoho Developer (Fresher), QA (Manual), SEO Fresher — multiple active roles</p>
+      </div>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">ReactJS</span><span class="tech-tag">NodeJS</span><span class="tech-tag">PHP</span>
+      <span class="tech-tag">.NET</span><span class="tech-tag">Flutter</span><span class="tech-tag">Zoho</span>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>Vision Infotech is genuinely one of the MOST accessible companies for students from all backgrounds — their hiring page explicitly lists Diploma CS/IT, B.Voc, BCA, B.Sc IT, and even non-IT fields. They posted multiple fresher roles as recently as 4 days ago on Indeed (June '26). Culture described as growth + creativity focused. The Zoho Developer fresher role is a goldmine if you're interested in ERP/CRM. Highly recommended for diploma holders especially.</p>
+    </div>
+    <div class="address-row">📍 <span>Begampura, Surat, Gujarat · Also Adajan branch</span></div>
+    <a href="https://visioninfotech.in" class="website-link">🌐 visioninfotech.in</a>
+  </div>
+
+  <!-- BIGSCAL -->
+  <div class="company-card top-pick">
+    <div class="top-pick-ribbon">⭐ Top Pick #3</div>
+    <div class="rank-num">03</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Bigscal Technologies Pvt. Ltd.</div>
+        <div class="company-est">Est. 2010 · ~157 employees · Lal Darwaja, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-diploma">Diploma OK</span>
+        <span class="badge badge-warn">14 Open Jobs Now</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block">
+        <label>Fresher Package</label>
+        <p><span class="salary-pill">₹1.7–3.5 LPA</span></p>
+        <p style="margin-top:6px;font-size:12px;color:var(--text-muted)">.NET devs up to ₹29K/month; entry roles around ₹14–17K/month</p>
+      </div>
+      <div class="info-block">
+        <label>Domains Hiring (Active)</label>
+        <p>ReactJS, .NET, Java, MERN Stack, BDE (Business Dev), SEO</p>
+      </div>
+      <div class="info-block">
+        <label>Company Scale</label>
+        <p>Revenue ~$43.9M (2026) · Clients in USA, EU, Australia · Enterprise grade</p>
+      </div>
+      <div class="info-block">
+        <label>Culture</label>
+        <p>2 Saturdays off · Events & celebrations · Supportive seniors per reviews</p>
+      </div>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">MERN</span><span class="tech-tag">MEAN</span><span class="tech-tag">ReactJS</span>
+      <span class="tech-tag">.NET</span><span class="tech-tag">Java</span><span class="tech-tag">PHP</span>
+      <span class="tech-tag">Python</span><span class="tech-tag">Flutter</span><span class="tech-tag">AWS</span>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>Bigscal is a legit enterprise company with almost $44M in revenue — that's real scale. They're actively posting on LinkedIn as we speak (React, .NET, Java, BDE). The package is on the lower end for freshers, but the <em>exposure</em> to enterprise-grade offshore projects is genuinely valuable resume material. Reviews say seniors are supportive and work culture is decent. 14 open positions right now — go apply. Package can be negotiated upward if you show skills.</p>
+    </div>
+    <div class="address-row">📍 <span>1st Floor, B-Millenium Point, Lal Darwaja Station Rd, Opp. Gabani Kidney Hospital, Surat 395003</span></div>
+    <a href="https://www.bigscal.com/careers" class="website-link">🌐 bigscal.com/careers</a>
+  </div>
+
+  <!-- ===== TIER 2 ===== -->
+  <div class="section-header">
+    <span class="section-tag">🥈 Priority Tier 2</span>
+    <span class="section-title">Strong Options — Good Package, Fresher-Friendly</span>
+  </div>
+
+  <!-- NAROLA -->
+  <div class="company-card">
+    <div class="rank-num">04</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Narola Infotech Pvt. Ltd.</div>
+        <div class="company-est">18+ years · 350+ IT Professionals Trained · Adajan, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-warn">Referral Program Active</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block">
+        <label>Fresher Package</label>
+        <p><span class="salary-pill">₹3–3.5 LPA</span></p>
+        <p style="margin-top:6px;font-size:12px;color:var(--text-muted)">Senior SWE up to ₹4.74 LPA · Compensation rated 3.7/5 on Glassdoor</p>
+      </div>
+      <div class="info-block">
+        <label>Domains</label>
+        <p>PHP, .NET, Mobile Dev, Android, iOS, Ruby on Rails, Machine Learning, DevOps</p>
+      </div>
+      <div class="info-block">
+        <label>Notable</label>
+        <p>3000+ projects delivered · 1500+ clients · 50+ countries served</p>
+      </div>
+      <div class="info-block">
+        <label>Work Culture</label>
+        <p>Mon–Sat (half day Sat), Yearly picnic, Annual party, Birthday celebrations</p>
+      </div>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>Narola is one of Surat's most established names with 18+ years of experience and a huge training program. They literally trained 350+ IT professionals — so learning is in their DNA. The package is average for Surat but they offer stability. A couple of employee reviews mention management issues in the mobile division, so ask about team structure during interviews. Their referral program (₹5,000 bonus) shows they value community hiring. Good solid first job, not glam but reliable.</p>
+    </div>
+    <div class="address-row">📍 <span>Regent Square, 104-105, Kalpana Chawla Marg, above D-Mart, Adajan, Surat 395009</span></div>
+    <a href="https://www.narolainfotech.com/careers" class="website-link">🌐 narolainfotech.com/careers</a>
+  </div>
+
+  <!-- CREST INFOSYSTEMS -->
+  <div class="company-card">
+    <div class="rank-num">05</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Crest Infosystems Pvt. Ltd.</div>
+        <div class="company-est">Est. 2010 · 100–249 employees · Adajan, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-warn">Internship→Job</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block">
+        <label>Fresher Package</label>
+        <p><span class="salary-pill">₹2.5–4 LPA</span></p>
+      </div>
+      <div class="info-block">
+        <label>Domains</label>
+        <p>iOS, Android, Frontend, Backend, ML/AI, Blockchain, AR/VR, Cloud, ERP, SaaS</p>
+      </div>
+      <div class="info-block">
+        <label>Why It Stands Out</label>
+        <p>Widest tech stack in Surat — AR/VR, Blockchain, IoT, ML — rare for a city-based firm</p>
+      </div>
+      <div class="info-block">
+        <label>Internship Entry</label>
+        <p>Actively accepts MERN internship applications with full-time conversion possible</p>
+      </div>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>If you're a CSE student who wants to flex with niche tech — AR/VR, blockchain, AI — Crest is the move. They're a 100–249 employee company so you won't be a number, and the diversity of their stack means you can pivot within the company as you grow. Multiple sources confirm they accept MERN stack interns. One of the better options for someone from B.Voc or Diploma who has strong project portfolio to show.</p>
+    </div>
+    <div class="address-row">📍 <span>411-414, Wood Square, L.P. Savani Road, Adajan, Surat 395009</span></div>
+    <a href="https://www.crestinfosystems.com/career" class="website-link">🌐 crestinfosystems.com/career</a>
+  </div>
+
+  <!-- DIFFERENZ SYSTEM -->
+  <div class="company-card">
+    <div class="rank-num">06</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Differenz System India</div>
+        <div class="company-est">Est. 2012 · Offices in India, USA & Australia · Adajan, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-bvoc">B.Voc OK</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block">
+        <label>Fresher Package</label>
+        <p><span class="salary-pill">₹3–5 LPA</span></p>
+      </div>
+      <div class="info-block">
+        <label>Domains</label>
+        <p>Web Apps, Mobile Apps, Salesforce, Machine Learning, UI/UX, Startup/SME Solutions</p>
+      </div>
+      <div class="info-block">
+        <label>Global Reach</label>
+        <p>Offices in India, USA, Australia — international exposure from day one</p>
+      </div>
+      <div class="info-block">
+        <label>Culture</label>
+        <p>Described as high productivity, healthy environment, strong client impact</p>
+      </div>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>A solid mid-size company with global offices — that US/Australia angle is great for your resume. Salesforce is a niche they offer that very few Surat companies do, and Salesforce devs are paid ridiculously well globally. If you want to get into Salesforce ecosystem or ML from day one, Differenz is worth targeting specifically. Package is in the better range for Surat freshers.</p>
+    </div>
+    <div class="address-row">📍 <span>308, Shivalik Western, Subhash Chandra Bose Marg, Adajan, Surat 395009</span></div>
+    <a href="https://www.differenzsystem.com/careers" class="website-link">🌐 differenzsystem.com/careers</a>
+  </div>
+
+  <!-- ===== TIER 3 ===== -->
+  <div class="section-header">
+    <span class="section-tag">🥉 Priority Tier 3</span>
+    <span class="section-title">Decent Options — Good Learning, Average Package</span>
+  </div>
+
+  <!-- ELAUNCH -->
+  <div class="company-card">
+    <div class="rank-num">07</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">ELaunch Solution Pvt. Ltd.</div>
+        <div class="company-est">Est. 2012 · 1250+ Projects · Katargam, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-diploma">Diploma OK</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block"><label>Fresher Package</label><p><span class="salary-pill">₹2–3.5 LPA</span></p></div>
+      <div class="info-block"><label>Domains</label><p>iOS, Android, E-commerce, IoT, AI/ML, Blockchain, Game Dev, Web Testing</p></div>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">Flutter</span><span class="tech-tag">React Native</span><span class="tech-tag">Laravel</span>
+      <span class="tech-tag">AI/ML</span><span class="tech-tag">Blockchain</span><span class="tech-tag">IoT</span>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>ELaunch has 1250+ projects and 70% of business is repeat clients — that's a sign of quality. Good for someone who wants breadth across mobile, web, and emerging tech. 12-year-old company with steady growth. Package is on the lower side but the learning curve is steep (good thing).</p>
+    </div>
+    <div class="address-row">📍 <span>A/301, RJD Business Hub, Nagina Vadi Rd, Katargam, Surat 395004</span></div>
+    <a href="https://www.elaunchinfotech.com/career" class="website-link">🌐 elaunchinfotech.com/career</a>
+  </div>
+
+  <!-- INSTANCE IT -->
+  <div class="company-card">
+    <div class="rank-num">08</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Instance IT Solutions</div>
+        <div class="company-est">10+ Years · 750+ Projects · 100+ Team Members · Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block"><label>Fresher Package</label><p><span class="salary-pill">₹2.5–4 LPA</span></p></div>
+      <div class="info-block"><label>Domains</label><p>Web Dev, Mobile Apps, Desktop, ERP Implementation, Digital Marketing, Enterprise</p></div>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>Instance IT is a 100-person company celebrating 10+ years, which means stability. Their 4 core values (betterment, excellence, accountability, success) are actually reflected in how employees talk about them. Good choice if you want ERP exposure early in your career — ERP skills = high-paying niche long-term.</p>
+    </div>
+    <div class="address-row">📍 <span>13-17, 1st Floor, Shivan Avenue, Causeway Link Rd, Surat 395004</span></div>
+    <a href="https://www.instanceit.com/careers" class="website-link">🌐 instanceit.com/careers</a>
+  </div>
+
+  <!-- TRIVENI GLOBAL -->
+  <div class="company-card">
+    <div class="rank-num">09</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">Triveni Global Software Services LLP</div>
+        <div class="company-est">India + USA offices · Adajan, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-bvoc">B.Voc OK</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block"><label>Fresher Package</label><p><span class="salary-pill">₹2.5–4 LPA</span></p></div>
+      <div class="info-block"><label>Domains</label><p>Custom Software, MVP Dev, Mobile Apps, IoT, DevOps, MLM Software, Digital Marketing</p></div>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>Triveni uniquely emphasizes <em>mental well-being</em> in their hiring pitch — that's actually rare and meaningful. They have India + USA offices so international exposure is real. MLM software is a niche skill (surprisingly lucrative). Good bet if you want a human work culture, not a grind factory.</p>
+    </div>
+    <div class="address-row">📍 <span>401, Marvella Business Hub, Opp. Pal RTO, Adajan, Surat 395009</span></div>
+    <a href="https://triveniglobalsoft.com/careers" class="website-link">🌐 triveniglobalsoft.com</a>
+  </div>
+
+  <!-- WEEETCH -->
+  <div class="company-card">
+    <div class="rank-num">10</div>
+    <div class="card-header">
+      <div>
+        <div class="company-name">WeeTech Solution Pvt. Ltd.</div>
+        <div class="company-est">20–30 Industry Sectors · APMC, Surat</div>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-hire">Hires Freshers</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="info-block"><label>Fresher Package</label><p><span class="salary-pill">₹2.5–4 LPA</span></p></div>
+      <div class="info-block"><label>Domains</label><p>Web, Mobile, React Native, Flutter, Node.js, Java, Testing & QA, UI/UX</p></div>
+    </div>
+    <div class="remark-box">
+      <div class="remark-label">📝 My Remark</div>
+      <p>WeeTech is consistently ranked #1 in most "best IT companies Surat" lists, which is impressive brand recognition. They've served 20-30 industries which means variety in projects. Good for building a generalist skillset early in career. Just not the most progressive tech stack.</p>
+    </div>
+    <div class="address-row">📍 <span>401, APMC, Sahara Darwaja Ring Rd, Surat 395003</span></div>
+    <a href="https://www.weetechsolution.com" class="website-link">🌐 weetechsolution.com</a>
+  </div>
+
+  <!-- ===== TIER 4: ALSO WORTH KNOWING ===== -->
+  <div class="section-header">
+    <span class="section-tag">📋 Tier 4</span>
+    <span class="section-title">Also Worth Checking — Niche or Selective</span>
+  </div>
+
+  <!-- SUMMARY TABLE -->
+  <div style="overflow-x:auto;">
+  <table class="summary-table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Company</th>
+        <th>Est.</th>
+        <th>Package (Fresher)</th>
+        <th>Diploma?</th>
+        <th>B.Voc?</th>
+        <th>Key Tech</th>
+        <th>Address</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>11</td>
+        <td><strong style="color:var(--text)">Netsol IT Solutions</strong></td>
+        <td>—</td>
+        <td>₹2–3.5 LPA</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td><span class="rating-dot dot-yellow"></span>Maybe</td>
+        <td>Web, Mobile, Custom Software</td>
+        <td>SNS Interio, Bhatar, Surat</td>
+      </tr>
+      <tr>
+        <td>12</td>
+        <td><strong style="color:var(--text)">VPN Infotech</strong></td>
+        <td>—</td>
+        <td>₹2–3 LPA</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td>Laravel, PWA, Mobile, QA</td>
+        <td>Proton Plus, Adajan, Surat</td>
+      </tr>
+      <tr>
+        <td>13</td>
+        <td><strong style="color:var(--text)">UniQual iTech</strong></td>
+        <td>—</td>
+        <td>₹2–3.5 LPA</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td>UI/UX, Web Dev, QA</td>
+        <td>Valentina Business Hub, Surat</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td><strong style="color:var(--text)">Xcellence IT</strong></td>
+        <td>2007</td>
+        <td>₹2–3 LPA</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td><span class="rating-dot dot-yellow"></span>Maybe</td>
+        <td>Web, Mobile, Industrial Automation</td>
+        <td>Hira Modi St, Sagrampura, Surat</td>
+      </tr>
+      <tr>
+        <td>15</td>
+        <td><strong style="color:var(--text)">August Infotech</strong></td>
+        <td>2000</td>
+        <td>₹2.5–4 LPA</td>
+        <td><span class="rating-dot dot-yellow"></span>Maybe</td>
+        <td><span class="rating-dot dot-yellow"></span>Maybe</td>
+        <td>Python, Drupal, AWS, Data Analytics</td>
+        <td>SNS Platina, Vesu, Surat</td>
+      </tr>
+      <tr>
+        <td>16</td>
+        <td><strong style="color:var(--text)">TechVizor</strong></td>
+        <td>2017</td>
+        <td>₹2.5–4 LPA</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td><span class="rating-dot dot-green"></span>Yes</td>
+        <td>Web Dev, SaaS, eCommerce</td>
+        <td>Roongta Shopping Center, VIP Rd, Surat</td>
+      </tr>
+      <tr>
+        <td>17</td>
+        <td><strong style="color:var(--text)">KamalDhari Infotech</strong></td>
+        <td>~9 yrs</td>
+        <td>₹2–3 LPA</td>
+        <td><span class="rating-dot dot-yellow"></span>Maybe</td>
+        <td><span class="rating-dot dot-yellow"></span>Maybe</td>
+        <td>Shopify, WooCommerce, Mobile</td>
+        <td>Western Arena, Adajan, Surat</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- BONUS COMPANIES -->
+  <div class="section-header" style="margin-top:44px;">
+    <span class="section-tag">🔥 Hot Finds</span>
+    <span class="section-title">Emerging Companies Actively Hiring Freshers Right Now</span>
+  </div>
+
+  <div class="intro-prose">
+    These are smaller/newer companies that showed up heavily in <em>active job postings</em> on Indeed and Glassdoor in June 2026. They may not be "famous" but they're literally hiring right now and often easier to break into.
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;">
+    <div class="company-card" style="margin-bottom:0;">
+      <div class="company-name" style="font-size:15px;">Zluck Solutions</div>
+      <div class="company-est">Surat · QA / Testing Focus</div>
+      <div class="badge-group" style="margin-top:8px;">
+        <span class="badge badge-hire">Hiring QA Freshers</span>
+        <span class="badge badge-diploma">Diploma OK</span>
+      </div>
+      <p style="margin-top:10px;font-size:13px;color:var(--text-dim)">Actively posting QA fresher roles. Great entry for testing specialization — Manual Testing → Automation is a strong career path.</p>
+    </div>
+    <div class="company-card" style="margin-bottom:0;">
+      <div class="company-name" style="font-size:15px;">Prometteur Solutions</div>
+      <div class="company-est">Surat · Full Stack Focus</div>
+      <div class="badge-group" style="margin-top:8px;">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-warn">Active June '26</span>
+      </div>
+      <p style="margin-top:10px;font-size:13px;color:var(--text-dim)">Multiple active fresher postings. Software Developer Fresher role open now. Good early-career landing spot.</p>
+    </div>
+    <div class="company-card" style="margin-bottom:0;">
+      <div class="company-name" style="font-size:15px;">Vasundhara Infotech</div>
+      <div class="company-est">Surat · Game Dev + Mobile</div>
+      <div class="badge-group" style="margin-top:8px;">
+        <span class="badge badge-hire">Hires Freshers</span>
+      </div>
+      <p style="margin-top:10px;font-size:13px;color:var(--text-dim)">One of the few Surat companies doing game development + MERN. Unique niche for CS students interested in Unity/gaming careers.</p>
+    </div>
+    <div class="company-card" style="margin-bottom:0;">
+      <div class="company-name" style="font-size:15px;">iRoid Solutions</div>
+      <div class="company-est">Surat · Mobile Dev Focus</div>
+      <div class="badge-group" style="margin-top:8px;">
+        <span class="badge badge-hire">Hires Freshers</span>
+        <span class="badge badge-diploma">Diploma OK</span>
+      </div>
+      <p style="margin-top:10px;font-size:13px;color:var(--text-dim)">Showed up in top June '26 Glassdoor fresher hiring list. Mobile-first company — good for Android/Flutter enthusiasts.</p>
+    </div>
+  </div>
+
+  <!-- TIPS -->
+  <div class="section-header" style="margin-top:52px;">
+    <span class="section-tag">💡 Pro Tips</span>
+    <span class="section-title">How to Actually Get Hired at These Companies</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+    <div class="remark-box" style="margin-top:0;">
+      <div class="remark-label">For B.Voc & Diploma Students</div>
+      <p>Lead with your projects, not your degree title. Surat IT companies are very project-portfolio driven. A GitHub with 2–3 real apps will outweigh your credentials on paper every time. Specifically target Vision Infotech, EnactOn, and Crest first — they explicitly welcome your background.</p>
+    </div>
+    <div class="remark-box" style="margin-top:0;">
+      <div class="remark-label">For B.E. CSE Students</div>
+      <p>You have the degree advantage but Surat is competitive. Brush up on DSA basics (they do test), and know at least one full-stack (MERN or Django+React). Most companies here hire via walk-in drives or direct website applications — LinkedIn and Naukri.com are secondary but useful.</p>
+    </div>
+    <div class="remark-box" style="margin-top:0;">
+      <div class="remark-label">Negotiating Package</div>
+      <p>Surat's IT salary range is ₹2–6 LPA for freshers. Don't accept below ₹2.5L if you're B.E./B.Voc. Diploma holders can realistically target ₹2–3.5L starting. Show projects, ask for a 3-month performance review clause, and negotiate after proving yourself.</p>
+    </div>
+    <div class="remark-box" style="margin-top:0;">
+      <div class="remark-label">Where to Apply</div>
+      <p>Direct company websites are best. Also check: Naukri.com (filter by Surat), LinkedIn Jobs, Indeed.in (search "IT fresher Surat"). Glassdoor has the most up-to-date active fresher listings for Surat right now (June 2026). Walk-in drives happen in Adajan/Vesu area on weekends.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="report-footer">
+    <p><strong>Research compiled: June 2026</strong> · Data sourced from Glassdoor, Indeed, LinkedIn, company websites, Brandveda, TechBehemoths, SelectedFirms, and live job postings.<br>
+    Salary figures are estimates based on crowdsourced data and may vary. Always verify directly with the company during interviews.<br>
+    <strong>Report prepared for:</strong> CSE / IT / B.Voc Software Development / Diploma CS students near Bardoli–Surat, Gujarat.</p>
+  </div>
+
+</div>
+</body>
+</html>
